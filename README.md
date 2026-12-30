@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="icon.svg" alt="Blood agent icon" width="128" height="128">
+</p>
+
 # blood_agents
 
 Provider-agnostic LLM agent SDK for [Blood](https://github.com/anomalyco/blood). One set of core types, six wire adapters, and a small tool-calling agent loop that runs on any supported provider.
